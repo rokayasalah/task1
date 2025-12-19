@@ -1,0 +1,409 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+           :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+            --gray-color: #95a5a6;
+            --border-radius: 8px;
+            --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            /* background-color: #f9f9f9; */
+            color: #333;
+            line-height: 1.6;
+            background-image: url(Screenshots/logoo.jpg);
+            background-position:center;
+            background-repeat: no-repeat;
+            background-size:cover;
+           
+        }
+
+        .container{
+            width: 95%;
+            padding:0 10px ;
+            margin: 0 auto;
+            background-color:  rgba(248, 205, 224, 0.5);
+          
+         
+
+        }
+
+        .header{
+            /* background-color:  rgb(207, 120, 159); */
+            box-shadow: var(--box-shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100000000000000;
+        }
+
+          nav {
+            display: flex;
+            justify-content: space-between;
+           
+            padding: 15px 0;
+        }
+
+        .nav-img{
+           width: 70px;
+           text-align: left;
+           width: 5
+           0%;
+           margin: 0 10px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+         .nav-img img{
+             width: 70px;
+             border-radius: 40%;
+         }
+
+
+           .nav-li{
+            text-align: right;
+           display:flex ;
+                align-items: center;
+            padding: 15px 0;
+             justify-content: space-between;
+
+        }
+
+
+
+           .nav-li ul{
+           list-style: none;
+          display: flex;
+            justify-content: space-between;
+             
+              width: 40%;
+               padding: 10px 0;
+        }
+
+
+        .nav-li ul li{
+           
+            text-decoration: none;
+           list-style: none;
+            justify-content: space-between;
+            
+           margin: 0 15px;
+          
+        }
+         .nav-li ul li a{
+            text-decoration: none;
+           list-style: none;
+            color: #ec5288;
+          font-size: 40px;
+            font-style: normal;
+            font-weight: 1000;
+            font:bolder;
+            font-family: 'Courier New', Courier, monospace;
+            font-variant: small-caps;
+          
+           
+        }
+
+
+
+        /* 11111111111111111111111111111111111111111111111111111111111111111 */
+         /* shop*/
+         
+        .product-page{
+            padding: 30px 0;
+        }
+        .product-header{
+            background-color: azure;
+            padding: 20px;
+            box-shadow:var(--box-shadow);
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        .product-title{
+            font-size: 40px;
+            font-family: 'Courier New', Courier, monospace;
+            color:var(--primary-color) ; 
+             margin-bottom: 10px;
+        }
+        .product-price{
+            color:var(--accent-color) ;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        /*  */
+        .product-images{
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            box-shadow: var(--box-shadow);
+            margin-bottom: 30px;
+              justify-content: center;
+        }
+            .main-img {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 20%;
+            margin-bottom: 20px;
+            text-align: center;
+          
+        }
+
+            .main-img img {
+           width: 60%;
+            height: 100%;
+            object-fit: cover;
+             border-radius: 15px;
+          
+        } 
+        .images-nail{
+             display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .thenail{
+             width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: border 0.3s;
+
+        }
+
+         .thenail img{
+               width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+
+        }
+
+        
+         .thenail:hover img{
+           transform: scale(1.1);
+        }
+        .section-productofdescribtion{
+             background-color: aliceblue;
+             border-radius: var(--border-radius) ;
+             box-shadow: var(--box-shadow);
+             padding: 30px;
+             margin-bottom: 30px;
+        }
+        .product-describtion{
+            color: rgb(187, 27, 123);
+            margin-bottom: 30px;
+            width: 80%;
+            font-size: 20px;
+            line-height: 1.5;
+            font-weight: bold;
+            font-style: normal;
+             font-family: 'Courier New', Courier, monospace;
+        }
+        .product-feature{
+            margin: 25px 0;
+             background-color: #ffffff;
+        }
+         
+        .h3-product-feature{
+           color: rgb(95, 28, 52);
+           margin-bottom: 20px;
+           font-size: 30px;
+           margin-left: 20px;
+        }
+        .feature-list{
+           list-style:square;
+            padding-right: 20px;
+             margin-left: 20px;
+             padding:20px ;
+        }
+
+          .feature-list li{
+           color: rgb(117, 33, 69);
+           margin-bottom: 15px;
+           font-size: large;
+           margin-left: 30px;
+           
+        }
+
+        /*  1111111111111111111111111111111111111111111 */
+        .order-form {
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px solid var(--light-color);
+           
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            width: fit-content;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+
+        .quantity-btn {
+            background-color: #f1f1f1;
+            border: none;
+            width: 40px;
+            height: 40px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .quantity-btn:hover {
+            background-color: #e1e1e1;
+        }
+
+           .quantity-input {
+            width: 60px;
+            height: 40px;
+            text-align: center;
+            border: none;
+            border-left: 1px solid #ddd;
+            border-right: 1px solid #ddd;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+
+
+         .product-imagenail {
+            display: none;
+        }
+
+        /* عند اختيار صورة مصغرة، تغيير الصورة الرئيسية */
+        #nail1:checked ~ .main-img img {
+            content: url(Screenshots/nail9.jpg);
+        }
+
+        #nail2:checked ~ .main-img img {
+            content: url(Screenshots/nails18.jpg);
+        }
+
+        #nail3:checked ~ .main-img img {
+            content: url(Screenshots/nails10.jpg);
+        }
+
+        #nail4:checked ~ .main-img img {
+            content: url(Screenshots/nails19.jpg);
+        }
+        #nail5:checked ~ .main-img img {
+            content: url(Screenshots/nails20.jpg);
+        }
+        #nail6:checked ~ .main-img img {
+            content: url(Screenshots/nails12.jpg);
+        }
+        #nail7:checked ~ .main-img img {
+            content: url(Screenshots/nails5.jpg);
+        }
+        #nail8:checked ~ .main-img img {
+            content: url(Screenshots/nails4.jpg);
+        }
+        #nail9:checked ~ .main-img img {
+            content: url(Screenshots/nails8.jpg);
+        }
+        #nail10:checked ~ .main-img img {
+            content: url(Screenshots/nails6.jpg);
+        }
+        #nail11:checked ~ .main-img img {
+            content: url(Screenshots/nails17.jpg);
+        }
+
+        
+
+        /* تلوين الصورة المصغرة المختارة */
+        .thenail label {
+            display: block;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .product-imagenail:checked + label .thenail {
+            border-color:#5f1a3b ;
+        }
+
+        .add-to-cart {
+            background-color: #5f1a3b;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: #5f1a3b;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .add-to-cart:hover {
+            background-color: #c44a85;
+        }
+
+
+
+
+/* 0000000000000000  contact  000000000 */
+
+        #commentText{
+            border-color: #e080a8;
+            border-width: 5px;
+            border-radius: 10px;
+        }
+        .contact{
+            text-align: center;
+            padding: 30px ;
+            margin-top: 0px;
+
+
+        }
+        .section-title{
+            font-family: 'Courier New', Courier, monospace;
+            font-style: normal;
+            font-size: 50px;
+            font-weight: bold;
+            font-variant-caps: all-petite-caps;
+            color: #5d0732;
+        }
+
+        .submit-comment{
+            border-radius: 20%;
+            border-width: 20px 30px;
+            border-color: #5d0732;
+            color: #f3b2d5;
+            border-style: solid;
+            background-color: #5d0732;
+            font-family: 'Courier New', Courier, monospace;
+            font-style: normal;
+            font-size: 30px;
+            font-weight: bold;
+            
+
+        }
+        

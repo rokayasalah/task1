@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+        .product-page{
+            padding: 30px 0;
+        }
+        .product-header{
+            background-color: azure;
+            padding: 20px;
+            box-shadow:var(--box-shadow);
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        .product-title{
+            font-size: 40px;
+            font-family: 'Courier New', Courier, monospace;
+            color:var(--primary-color) ; 
+             margin-bottom: 10px;
+        }
+        .product-price{
+            color:var(--accent-color) ;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        /*  */
+        .product-images{
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            box-shadow: var(--box-shadow);
+            margin-bottom: 30px;
+              justify-content: center;
+        }
+            .main-img {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 20%;
+            margin-bottom: 20px;
+            text-align: center;
+          
+        }
+
+            .main-img img {
+           width: 60%;
+            height: 100%;
+            object-fit: cover;
+             border-radius: 15px;
+          
+        } 
+        .images-nail{
+             display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .thenail{
+             width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: border 0.3s;
+
+        }
+
+         .thenail img{
+               width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+
+        }
+
+        
+         .thenail:hover img{
+           transform: scale(1.1);
+        }
+        .section-productofdescribtion{
+             background-color: aliceblue;
+             border-radius: var(--border-radius) ;
+             box-shadow: var(--box-shadow);
+             padding: 30px;
+             margin-bottom: 30px;
+        }
+        .product-describtion{
+            color: rgb(187, 27, 123);
+            margin-bottom: 30px;
+            width: 80%;
+            font-size: 20px;
+            line-height: 1.5;
+            font-weight: bold;
+            font-style: normal;
+             font-family: 'Courier New', Courier, monospace;
+        }
+        .product-feature{
+            margin: 25px 0;
+             background-color: #ffffff;
+        }
+         
+        .h3-product-feature{
+           color: rgb(95, 28, 52);
+           margin-bottom: 20px;
+           font-size: 30px;
+           margin-left: 20px;
+        }
+        .feature-list{
+           list-style:square;
+            padding-right: 20px;
+             margin-left: 20px;
+             padding:20px ;
+        }
+
+          .feature-list li{
+           color: rgb(117, 33, 69);
+           margin-bottom: 15px;
+           font-size: large;
+           margin-left: 30px;
+           
+        }
+
+        /*  1111111111111111111111111111111111111111111 */
+        .order-form {
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px solid var(--light-color);
+           
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            width: fit-content;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+
+        .quantity-btn {
+            background-color: #f1f1f1;
+            border: none;
+            width: 40px;
+            height: 40px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .quantity-btn:hover {
+            background-color: #e1e1e1;
+        }
+
+           .quantity-input {
+            width: 60px;
+            height: 40px;
+            text-align: center;
+            border: none;
+            border-left: 1px solid #ddd;
+            border-right: 1px solid #ddd;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+
+
+         .product-imagenail {
+            display: none;
+        }
+
+        /* عند اختيار صورة مصغرة، تغيير الصورة الرئيسية */
+        #nail1:checked ~ .main-img img {
+            content: url(Screenshots/nail9.jpg);
+        }
+
+        #nail2:checked ~ .main-img img {
+            content: url(Screenshots/nails18.jpg);
+        }
+
+        #nail3:checked ~ .main-img img {
+            content: url(Screenshots/nails10.jpg);
+        }
+
+        #nail4:checked ~ .main-img img {
+            content: url(Screenshots/nails19.jpg);
+        }
+        #nail5:checked ~ .main-img img {
+            content: url(Screenshots/nails20.jpg);
+        }
+        #nail6:checked ~ .main-img img {
+            content: url(Screenshots/nails12.jpg);
+        }
+        #nail7:checked ~ .main-img img {
+            content: url(Screenshots/nails5.jpg);
+        }
+        #nail8:checked ~ .main-img img {
+            content: url(Screenshots/nails4.jpg);
+        }
+        #nail9:checked ~ .main-img img {
+            content: url(Screenshots/nails8.jpg);
+        }
+        #nail10:checked ~ .main-img img {
+            content: url(Screenshots/nails6.jpg);
+        }
+        #nail11:checked ~ .main-img img {
+            content: url(Screenshots/nails17.jpg);
+        }
+
+        
+
+        /* تلوين الصورة المصغرة المختارة */
+        .thenail label {
+            display: block;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .product-imagenail:checked + label .thenail {
+            border-color:#5f1a3b ;
+        }
+
+        .add-to-cart {
+            background-color: #5f1a3b;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: #5f1a3b;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .add-to-cart:hover {
+            background-color: #c44a85;
+        }
+
+
+
+ -->
+
+
+
+
+
+
+
+         
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+          <nav class="navigation">
+                <div class="nav-img">
+                    <i><img src="./Screenshots/logo of nails5.jpg" alt="logo"  ></i>
+                </div>
+                <div class="nav-li">
+                   <ul class="nav-ul">
+                      <li><a href="index.html">Home</a></li>
+                      <li><a href="shop.html">Shop</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+                   </ul>
+                </div>
+         </nav>
+        </div>
+    </header>
+    <main class="product-page">
+        <div class="container">
+        <section class="product-header">
+            <h1 class="product-title">Nail Art Designs</h1>
+            <div class="product-price">20$</div>
+        </section>
+        <section class="product-images">
+            <input type="radio" name="thenail" id="nail1" class="product-imagenail" checked>
+            <input type="radio" name="thenail" id="nail2" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail3" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail4" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail5" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail6" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail7" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail8" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail9" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail10" class="product-imagenail">
+            <input type="radio" name="thenail" id="nail11" class="product-imagenail">
+             
+            <div class="main-img">
+                <img src="Screenshots/nail9.jpg" alt="nail">
+            </div>
+            <div class="images-nail">
+                <div class="thenail">
+                    <label for="nail1">
+                        <img src="Screenshots/nail9.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail2">
+                        <img src="Screenshots/nails18.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail3">
+                        <img src="Screenshots/nails10.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail4">
+                        <img src="Screenshots/nails19.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail5">
+                        <img src="Screenshots/nails20.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail6">
+                        <img src="Screenshots/nails12.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail7">
+                        <img src="Screenshots/nails5.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail8">
+                        <img src="Screenshots/nails4.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail9">
+                        <img src="Screenshots/nails8.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail10">
+                        <img src="Screenshots/nails6.jpg" alt="nail">
+                    </label>
+                </div>
+                <div class="thenail">
+                    <label for="nail11">
+                        <img src="Screenshots/nails17.jpg" alt="nail">
+                    </label>
+                </div>
+               
+
+
+
+            </div>
+        </section>
+
+        <section class="section-productofdescribtion">
+            <p class="product-describtion">Get glossy, long-lasting nails that stay shiny for up to 3 weeks with our expert gel polish treatment. We use unique, nail-safe colors to ensure a flawless, chip-free finish. Perfect for special occasions or everyday wear.</p>
+            <div class="product-feature">
+                <h3 class="h3-product-feature">Gel Polish Manicure - Features</h3>
+                <ul  class="feature-list">
+                    <li>Up to 3 weeks of wear without chipping</li>
+                    <li>Safe gel base coat</li>
+                    <li>Over 100 different colors</li>
+                    <li>High shine that lasts for days</li>
+                    <li>Safe, damage-free removal</li>
+                </ul>
+            </div>
+
+            <form action="#" class="order-form">
+                <div class="form-group  ">
+                      <label for="quantity">Quantity</label>
+                    <div>
+                       <button type="button"  class="quantity-btn plus">+</button>
+                       <input type="number" class="quantity-input" value="1" min="1" max="20">
+                        <button type="button"  class="quantity-btn minus">-</button>
+
+                    </div>
+                </div>
+                    <button type="submit" class="add-to-cart">
+                        <i class="fas fa-cart-plus"></i>Add to cart
+                    </button>
+
+
+            </form>
+
+        </section>
+
+        </div>
+       
+    </main>
+</body>
+</html>
